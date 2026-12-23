@@ -1,0 +1,19 @@
+name: WatchNav
+options:
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  WatchNav:
+    type: application
+    platform: iOS
+    sources: [WatchNavApp.swift]
+    scheme: {}
+    info:
+      path: Info.plist
+      properties:
+        UILaunchScreen: {}
+        NSLocationWhenInUseUsageDescription: Dùng để dẫn đường
+        UIBackgroundModes: [location]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.personal.watchnav
